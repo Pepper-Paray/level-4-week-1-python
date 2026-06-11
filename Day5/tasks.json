@@ -1,0 +1,14 @@
+[
+    {
+        "description": "Buy groceries",
+        "completed": false
+    },
+    {
+        "description": "Finish Python assignment",
+        "completed": false
+    },
+    {
+        "description": "Finish Python assignment",
+        "completed": false
+    }
+]
